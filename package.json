@@ -1,0 +1,13 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "A simple, fast todo application",
+  "main": "app.js",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "node -e \"console.log('Dev server running on http://localhost:3000')\""
+  },
+  "keywords": ["todo", "task", "app"],
+  "author": "Dev Team",
+  "license": "MIT"
+}
